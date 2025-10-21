@@ -1,0 +1,40 @@
+graph TD
+    A[Loan Application] --> B[Loan Details]
+    A --> C[Borrower Details]
+    B --> D[Financial Details]
+
+    subgraph Loan Application
+        A1(id)
+        A2(application_type)
+        A3(issue_date)
+        A4(loan_status)
+        A5(purpose)
+        A6(term)
+    end
+
+    subgraph Loan Details
+        B1(loan_amount)
+        B2(int_rate)
+        B3(installment)
+        B4(total_payment)
+        B5(last_payment_date)
+        B6(next_payment_date)
+    end
+
+    subgraph Borrower Details
+        C1(member_id)
+        C2(emp_length)
+        C3(emp_title)
+        C4(home_ownership)
+        C5(annual_income)
+        C6(dti)
+        C7(address_state)
+        C8(verification_status)
+        C9(total_acc)
+    end
+
+    subgraph Financial Details
+        D1(grade)
+        D2(sub_grade)
+        D3(last_credit_pull_date)
+    end
